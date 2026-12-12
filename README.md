@@ -1,6 +1,8 @@
 <!-- programme-header:v2 -->
 > **ROA Research Programme · A-OSP ecosystem** — [Author & programme hub](https://github.com/Luke883i/academics) · [ROA theory](https://github.com/Luke883i/ROA) · [CORA assurance](https://github.com/Luke883i/cora). Every repository is independently readable. Membership does not imply formal derivation, shared runtime, scientific validation, certification, or production readiness. Repository-local code, evidence, and governance remain authoritative.
 
+![AOSP programme — ROA, theoretical research; no independent validation](.github/aosp-programme.svg)
+
 ## Independent entrypoint
 
 **Purpose:** theoretical and critical research on bounded observation, semantics and epistemic governance. Start with the core paper or the corpus index below; no proof of general validity or scientific acceptance is asserted. **CORA and the applications can be used without reading ROA.**
@@ -49,6 +51,30 @@ often collapse: evidence versus permission, model output versus proof, review
 versus approval, export versus witness, and implementation versus validation.
 Unknown, contradiction, horizon-exceeded and review-required are legitimate
 outcomes rather than failures to produce fluent text.
+
+## Scientific proposition: sufficiency for decisions and revisions
+
+**Justified decisions under incomplete information.** A representation can preserve the current answer while losing the information needed to justify or revise it. Given a representation `tau: X -> Y` and a query `q`, exact preservation means `tau(x) = tau(y)` implies `q(x) = q(y)`. For a family of queries, the induced equivalence gives the coarsest sufficient partition, not a minimum of bytes, fields or computational cost. For revision, extend the observations to declared event continuations, including whether each is executable. Full continuation equivalence is stable under admissible events; a finite horizon need not be. Approximate and stochastic cases require a declared error metric and joint trajectories, not merely equal marginals. Bounded execution does not decide undecidable predicates.
+
+A claim supported by source A and one supported by source B can have the same verdict today and diverge when A is withdrawn. **Contract, trace and rules** are logical roles: object/version, questions and use; attributed evidence, dependencies and history; evaluation, obligations and authorization. A single representation may implement all three. Provenance is not truth; epistemic support is not permission; observed execution is not external acceptance. Epistemic debt records unresolved obligations and their dependants, not a monetary liability.
+
+This framing builds on established [abstract interpretation](https://doi.org/10.1145/512950.512973), [sequential-machine equivalence](https://www.cs.cmu.edu/~cdm/resources/Moore1956-gedanken-experiments.pdf), [provenance](https://www.w3.org/TR/prov-dm/), [belief revision](https://doi.org/10.2307/2274239) and [verification versus validation](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/). RLA, CRC, ECU/UCE and ECNN are local organizing concepts; the semantic composition need not be a numerical convolution. The candidate contribution is their combination with governed transformations, not new mathematical primitives or a unique necessary topology. A conventional equivalent representation is a valid comparator.
+
+**Exploratory results reported in the author’s manuscript, not reproduced here.** A finite revision model has 4, 21 and 27 equivalence classes at horizons 0, 1 and 2, with Python and SQL agreeing on 2,997 comparisons. Two algorithms agree on 12,393 pairs across 1,000 finite machines, while a two-event horizon loses 39 distinctions. In bounded software comparisons, iKant, an ablated configuration and elementary arithmetic each solve 40/40 divisibility cases; a structured YAML parser beats CORA’s lexical classifier 72/72 versus 42/72 (24 false negatives, six false positives). These synthetic, correlated cases support falsifiable mechanisms and counterexamples, not topology necessity, product-wide performance, independent validation or comparative superiority. The examined software revisions were [iKant-EDU](https://github.com/Luke883i/iKant-EDU/tree/1ece6d3147c53e83e62b5e3df3d4cb603597f0b6) and [CORA](https://github.com/Luke883i/cora/tree/9faedcfc2fd7bfa1f735c0c169ce94cbf4de6a9f); later revisions require fresh observations.
+
+The bryophyte modelling case (20 levels, 42 parameters) motivates the distinction between directly observed, transferred, modelled and unresolved support: the same number does not make the same species, scale or use valid. Calibration and independent biological observations remain necessary. A-OSP is an implementation witness, not a logical prerequisite or empirical confirmation.
+
+| Open research question | Required kind of evidence |
+| --- | --- |
+| RQ1 — Formal sufficiency | Proof or counterexample for declared queries, continuations and horizon |
+| RQ2 — Domain adequacy | Independent target observations and calibration |
+| RQ3 — Functional attribution | Real substitutions of software, state, Host and provider; scoped replay |
+| RQ4 — Cognitive efficacy | Same LLM with strong conventional controls, held-out tasks and costs |
+| RQ5 — Engineering efficacy | Same target, faults and independent oracle; method versus engine |
+| RQ6 — Cross-domain transfer | Independent domain criteria and provenance comparators |
+| RQ7 — Human–AI collaboration | Controlled human study, rework, quality and learning on new tasks |
+
+[iKant-EDU](https://github.com/Luke883i/iKant-EDU/blob/1ece6d3147c53e83e62b5e3df3d4cb603597f0b6/README.md) and [CORA](https://github.com/Luke883i/cora/blob/6e22d7d0f75829d4fceed442416cd2bf532f22b5/README.md) investigate distinct cognitive and engineering transitions; neither is a formal derivation or validation of ROA. The [programme hub](https://github.com/Luke883i/academics/blob/672bb9502ae7ec3c9062c7b1510f1a07392a8c5b/README.md) supplies the broader trajectory. Research claims remain open where these oracles are missing; equivalent conventional designs or adverse observations can defeat necessity or benefit claims without defeating the underlying formal question.
 
 ## Current governed chat path
 
