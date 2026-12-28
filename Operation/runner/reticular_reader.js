@@ -11,7 +11,6 @@ const ROUTES = Object.freeze([
   { test: /\b(claim admissibility|ammissibilit[aà].*claim|admissibility)\b/i, nodes:['ROA','CLAIM_ADMISSIBILITY'], ids:['roa-main-entrypoint','iv-computational-semantics-of-claim-admissibility'] },
   { test: /\b(ecnn|ecu|uce)\b/i, nodes:['RLA','CRC','ECU_ECNN'], ids:['main-paper-rla-ecnn-crc-pce','annex-c-ecnn-formalisation','annex-d-ecu-uce-specification'] },
   { test: /\b(rla|crc)\b/i, nodes:['RLA','CRC'], ids:['main-paper-rla-ecnn-crc-pce','annex-a-rla-crc-foundations'] },
-  { test: /\b(a-?osp|implementation|webapp|runtime topology)\b/i, nodes:['ROA','AOSP'], ids:['roa-main-entrypoint','aosp-whitepaper'] },
   { test: /\b(wolfram|ruliad|observer compiler)\b/i, nodes:['RLA','PCE'], ids:['observer-compiler-wolfram','main-paper-rla-ecnn-crc-pce'] },
   { test: /.*/s, nodes:['ROA'], ids:['roa-main-entrypoint'] },
 ]);

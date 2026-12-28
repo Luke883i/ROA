@@ -125,7 +125,6 @@ class SemanticPlaneTests(unittest.TestCase):
 
     def test_witnesses_never_upgrade_authority(self):
         nodes={n["id"]:n for n in json.loads(rt.RETICULUM.read_text(encoding="utf-8"))["nodes"]}
-        self.assertEqual(nodes["AOSP"]["authority_class"],"witness_only")
         self.assertEqual(nodes["BRYOPHYTE"]["authority_class"],"witness_only")
 
     def test_edges_have_vector_weights_debt_and_falsifiers(self):

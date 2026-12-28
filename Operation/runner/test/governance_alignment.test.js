@@ -43,11 +43,11 @@ test('semantic runtime declares one hosted authority path and exact artifact rea
   assert.equal(graph.control.debug_surface,'docx_write_and_exact_readback_required');
 });
 
-test('README preserves 20 unique canonical role/id rows; manifest equality remains owned by the corpus alignment gate',()=>{
+test('README preserves unique canonical role/id rows; manifest equality remains owned by the corpus alignment gate',()=>{
   const text=read('README.md');
   const rows=[...text.matchAll(/^\|\s*`([^`]+)`\s*\|\s*`([^`]+)`\s*\|/gm)].map(m=>({role:m[1],id:m[2]}));
-  assert.equal(rows.length,20);
-  assert.equal(new Set(rows.map((r)=>r.id)).size,20);
+  assert.equal(rows.length,13);
+  assert.equal(new Set(rows.map((r)=>r.id)).size,rows.length);
   assert.deepEqual(rows[0],{role:'main_entrypoint',id:'roa-main-entrypoint'});
   assert.deepEqual(rows.at(-1),{role:'bibliography',id:'full-apa-bibliografy-corpus-rla-crc-briophita-ecnn-roa'});
 });

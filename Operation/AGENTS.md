@@ -70,6 +70,8 @@ Timeout, Failure. Keep evidence state, named-use permission, approval, execution
 and world truth separate. Open debt/obligations propagate only through declared
 relevant dependencies and are discharged only by matching evidence or witness.
 
+Retired product-design and commercial material is outside the active public corpus. Historical mentions in scientific sources and append-only decisions are not acquisition paths, current product descriptions, or implementation evidence. Do not recover retired artifacts through old refs or external archives during governed retrieval; disclose unavailable evidence as such. New implementation claims require current independently attributed evidence. No private archive is a runtime dependency.
+
 ## 4. Hosted/local continuity
 
 The local inline runner and hosted chat port reuse the same admission state
