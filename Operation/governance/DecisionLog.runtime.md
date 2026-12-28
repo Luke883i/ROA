@@ -69,3 +69,13 @@
 - **rollback:** Remove the hosted boundary and retain the inline runtime; admission
   and corpus state require no migration.
 - **export:** runtime_policy
+
+## DEC-0015 — Retire superseded product-design and commercial materials from the active public corpus
+
+- **date:** 2026-12-28
+- **decision:** Remove superseded product collateral and its generated derivatives from the active tree, manifest, public navigation and semantic routing. Earlier experimental identities are not current product contracts. No automatic reintroduction or promotion.
+- **supersedes:** Active corpus effect of DEC-0008 only insofar as it concerns the retired collateral. Preserve the historical decision chain, unchanged scientific manuscripts and all other active governance.
+- **rationale:** The theory and governed reader must be independently usable without a historical product dossier. A citation in a preserved manuscript is historical attribution, not an active route or proof.
+- **acceptance:** Native corpus/reader/graph checks; prior independent confirmation of complete archival custody before merging removal. No public private-archive locator or dependency. This does not erase Git history, caches, forks or historical citations.
+- **rollback:** Review and revert this slice as one unit; do not restore a deprecated public corpus without explicit owner approval.
+- **export:** corpus_policy

@@ -42,7 +42,6 @@
     {"id":"USE_GATE","layer":"governed_use","state":"DERIVED_CONTRACT","authority_class":"external_policy_human"},
     {"id":"PCE","layer":"optional_simulation_bridge","state":"CURATED","authority_class":"bounded_bridge_only"},
     {"id":"BRYOPHYTE","layer":"falsification_surface","state":"CURATED","authority_class":"witness_only"},
-    {"id":"AOSP","layer":"implementation_witness","state":"CURATED","authority_class":"witness_only"},
     {"id":"HUMAN_AUTHORITY","layer":"authorization","state":"CURATED","authority_class":"human_external"}
   ],
   "edges": [
@@ -55,8 +54,7 @@
     {"from":"EPISTEMIC_DEBT","to":"USE_GATE","relation":"propagate_open_warrant","weight":{"routing":1,"preservation":1,"authority":0.8,"falsifiability":0.9,"debt_cost":0.35},"debt":["coding-reliability","dependency-completeness"],"optionality":"core_for_use","falsifier":"debt coding adds no diagnostic value against matched baseline"},
     {"from":"USE_GATE","to":"HUMAN_AUTHORITY","relation":"authorization_boundary","weight":{"routing":1,"preservation":1,"authority":1,"falsifiability":0.95,"debt_cost":0.25},"debt":["normative-legitimacy"],"optionality":"core_for_normative_use","falsifier":"system self-authorizes under separated-authority policy"},
     {"from":"RLA","to":"PCE","relation":"optional_simulation","weight":{"routing":0.2,"preservation":0.45,"authority":0.3,"falsifiability":0.85,"debt_cost":0.75},"debt":["encoding","distortion","overhead","reverse-equivalence"],"optionality":"optional_lateral","falsifier":"declared observable/distortion/overhead bound fails"},
-    {"from":"RLA","to":"BRYOPHYTE","relation":"instantiate_scientific_case","weight":{"routing":0.45,"preservation":0.55,"authority":0.4,"falsifiability":0.95,"debt_cost":0.7},"debt":["transfer","calibration","validation"],"optionality":"witness","falsifier":"compiled model fails constructibility or matched empirical challenge"},
-    {"from":"ROA","to":"AOSP","relation":"implementation_witness","weight":{"routing":0.35,"preservation":0.55,"authority":0.4,"falsifiability":0.9,"debt_cost":0.6},"debt":["empirical-payoff","production-readiness"],"optionality":"witness","falsifier":"implementation fails its receipt/readback/anti-false-green contract"}
+    {"from":"RLA","to":"BRYOPHYTE","relation":"instantiate_scientific_case","weight":{"routing":0.45,"preservation":0.55,"authority":0.4,"falsifiability":0.95,"debt_cost":0.7},"debt":["transfer","calibration","validation"],"optionality":"witness","falsifier":"compiled model fails constructibility or matched empirical challenge"}
   ],
   "core_route": ["RLA","CRC","ECU_ECNN","ROA","CLAIM_ADMISSIBILITY","EPISTEMIC_DEBT","USE_GATE","HUMAN_AUTHORITY"],
   "typed_terminals": ["Answer","Unknown","Contradiction","OutOfHorizon","Review","Timeout","Failure"]

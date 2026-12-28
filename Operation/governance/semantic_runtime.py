@@ -172,7 +172,7 @@ def validate_reticulum(graph: dict | None = None) -> list[str]:
             errors.append(f"falsifier-missing:{e['from']}->{e['to']}")
     if nodes.get("PCE", {}).get("authority_class") != "bounded_bridge_only":
         errors.append("pce-authority-boundary")
-    for wid in ("BRYOPHYTE", "AOSP"):
+    for wid in ("BRYOPHYTE",):
         if nodes.get(wid, {}).get("authority_class") != "witness_only":
             errors.append(f"witness-boundary:{wid}")
     for cid in ("CLAIM_ADMISSIBILITY", "EPISTEMIC_DEBT"):
